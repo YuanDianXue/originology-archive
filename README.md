@@ -6,8 +6,17 @@
 
 ## 本库早期文本
 
-- 《原点学：元理论总纲》 · [早期公开 PDF](./原点学：元理论总纲.pdf) · [总纲 v2](./原点学总纲v2.pdf)
-- 《时空假说》 · [v.2 正式公开版 PDF](./《时空假说》正式公开版v.2.pdf)
+### 《原点学总纲》
+
+| 版本 | GitHub 上传日期（北京时间） | 原件 |
+| --- | --- | --- |
+| 《原点学总纲》初版 · 纲领与使用守则 | [2026 年 3 月 9 日](https://github.com/YuanDianXue/originology-archive/commit/3d26cd93522720d39bc6ff5e0690b09d48deeb64) | [初版 PDF](https://github.com/YuanDianXue/originology-archive/blob/3d26cd93522720d39bc6ff5e0690b09d48deeb64/originology-outline.pdf) · [DOCX](https://github.com/YuanDianXue/originology-archive/blob/3d26cd93522720d39bc6ff5e0690b09d48deeb64/originology-outline.docx) |
+| 《原点学总纲》第二版 | [2026 年 3 月 14 日](https://github.com/YuanDianXue/originology-archive/commit/7711ec28b8da2eea9c8094c11f307690079ee809) | [第二版 PDF](https://github.com/YuanDianXue/originology-archive/blob/7711ec28b8da2eea9c8094c11f307690079ee809/%E5%8E%9F%E7%82%B9%E5%AD%A6%E6%80%BB%E7%BA%B2v2.pdf) |
+| 《原点学：元理论总纲》第三版 | [2026 年 3 月 16 日](https://github.com/YuanDianXue/originology-archive/commit/523980d4304bc4cba62b573103121edf0435ea64) | [第三版 PDF](https://github.com/YuanDianXue/originology-archive/blob/523980d4304bc4cba62b573103121edf0435ea64/%E5%8E%9F%E7%82%B9%E5%AD%A6%EF%BC%9A%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2.pdf) |
+
+### 《时空假说》
+
+[v.2 正式公开版 PDF](./《时空假说》正式公开版v.2.pdf)
 
 ## 2026年12月7日｜原点学常见误区解答
 
