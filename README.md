@@ -4,6 +4,12 @@
 
 **[前往原点学公开文本总库](https://github.com/YuanDianXue/yuandianxue-originology)** · [查阅各阶段文本与公开范围](https://yuandianxue.github.io/foundations/)
 
+## 2026年12月9日｜原点学：元理论总纲（重修稿）
+
+**[阅读当前重修稿 · 中文原文](https://github.com/YuanDianXue/yuandianxue-originology/blob/main/%E5%8E%9F%E7%82%B9%E5%AD%A6_%E5%85%83%E7%90%86%E8%AE%BA%E6%80%BB%E7%BA%B2_2026-12-09.md)** — 郭康，版本时间戳：2026-12-09T21:20:38+08:00。仅适用于下次更新以前。
+
+本库仍保留早期版本及原始上传记录。
+
 ## 本库早期文本
 
 ### 《原点学总纲》
