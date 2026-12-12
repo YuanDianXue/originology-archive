@@ -1,5 +1,7 @@
 # 原点学早期公开文稿档案
 
+作者 / Author：郭康（Kang Guo） · ORCID：[0009-0000-0281-169X](https://orcid.org/0009-0000-0281-169X)
+
 本仓库保留《原点学：元理论总纲》和《时空假说》等文稿的早期公开版本与发布时间线。
 
 **[前往原点学公开文本总库](https://github.com/YuanDianXue/yuandianxue-originology)** · [查阅各阶段文本与公开范围](https://yuandianxue.github.io/foundations/)
